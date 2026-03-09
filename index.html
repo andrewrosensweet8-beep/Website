@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-in-One Fun Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>All-in-One Fun Hub</h1>
+    <p>Chat, play mini games, watch TV picks, use AI ideas, and track sports in one place.</p>
+    <button id="themeToggle" aria-label="Toggle theme">🌙 Toggle Theme</button>
+  </header>
+
+  <main class="grid">
+    <section class="card" id="chat">
+      <h2>💬 Quick Chat</h2>
+      <div id="chatWindow" class="chat-window" aria-live="polite"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Say something..." required />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <section class="card" id="games">
+      <h2>🎮 Mini Game: Guess the Number</h2>
+      <p>Guess a number between 1 and 20.</p>
+      <form id="gameForm" class="chat-form">
+        <input id="guessInput" type="number" min="1" max="20" required />
+        <button type="submit">Guess</button>
+      </form>
+      <p id="gameMessage">Good luck!</p>
+      <button id="resetGame">Reset Game</button>
+    </section>
+
+    <section class="card" id="tv">
+      <h2>📺 Tonight's TV Picks</h2>
+      <ul>
+        <li>8:00 PM — Sci-Fi Adventure</li>
+        <li>9:00 PM — Comedy Night Live</li>
+        <li>10:00 PM — Championship Recap</li>
+      </ul>
+      <small>Replace these with your real streaming links.</small>
+    </section>
+
+    <section class="card" id="ai">
+      <h2>🤖 AI Idea Generator</h2>
+      <p>Need something to do? Get a random AI suggestion:</p>
+      <button id="ideaBtn">Give me an idea</button>
+      <p id="ideaOutput">Click the button to get started.</p>
+    </section>
+
+    <section class="card" id="sports">
+      <h2>🏅 Sports Tracker</h2>
+      <table>
+        <thead>
+          <tr><th>Team</th><th>Status</th><th>Last Result</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sharks FC</td><td class="live">LIVE</td><td>2 - 1</td></tr>
+          <tr><td>Metro Hoops</td><td>Upcoming</td><td>vs Rockets at 7:30 PM</td></tr>
+          <tr><td>Ice Kings</td><td>Final</td><td>W 4 - 3</td></tr>
+        </tbody>
+      </table>
+      <small>Hook this section to an API later for real-time scores.</small>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for fun 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
